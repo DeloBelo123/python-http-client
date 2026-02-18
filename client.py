@@ -1,4 +1,4 @@
-from my_debugger import *
+from debugger import *
 from typing import Optional,Type,Literal,TypeVar,get_type_hints
 from pydantic import BaseModel
 import pydantic
